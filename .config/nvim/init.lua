@@ -103,6 +103,20 @@ require("lazy").setup({
         build = 'cd app && yarn install'
     },
     {
+        "nvim-treesitter/nvim-treesitter",
+        build = ":TSUpdate",
+        opts = {
+            ensure_installed = {
+                "lua",
+                "python",
+                "markdown",
+                "markdown_inline",
+                "vim",
+                "vimdoc",
+            },
+        },
+    },
+    {
         'brenoprata10/nvim-highlight-colors',
         config = function()
             require("nvim-highlight-colors").setup({
