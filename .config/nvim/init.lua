@@ -99,8 +99,24 @@ require("lazy").setup({
     },
     { "lukas-reineke/indent-blankline.nvim" },
     {
-        'iamcco/markdown-preview.nvim',
-        build = 'cd app && yarn install'
+        "iamcco/markdown-preview.nvim",
+
+        lazy = false,
+
+        build = "cd app && npm install",
+
+        init = function()
+            vim.g.mkdp_theme = "dark"
+            vim.g.mkdp_filetypes = { "markdown" }
+        end,
+
+        keys = {
+            {
+                "<leader>vv",
+                "<cmd>MarkdownPreviewToggle<CR>",
+                desc = "Toggle Markdown Preview",
+            },
+        },
     },
     {
         "nvim-treesitter/nvim-treesitter",

@@ -20,6 +20,8 @@ utils.opt('o', 'splitbelow', true)
 utils.opt('o', 'splitright', true)
 utils.opt('o', 'wildmode', 'list:longest')
 utils.opt('o', 'clipboard', 'unnamed,unnamedplus')
+utils.opt('o', 'wrap', true)
+utils.opt('o', 'linebreak', true)
 
 -- Window local options
 utils.opt('w', 'number', true)
